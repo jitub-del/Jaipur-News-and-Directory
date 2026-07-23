@@ -1,17 +1,3 @@
-None selected 
-
-Skip to content
-Using Gmail with screen readers
-Enable desktop notifications for Gmail.
-   OK  No thanks
-1 of 10,538
-Jaipur site
-Inbox
-
-Jitendra Bhojwani <jitendrabhojwani10@gmail.com>
-8:47 AM (0 minutes ago)
-to me
-
 import streamlit as st
 from datetime import datetime
 
@@ -170,12 +156,11 @@ elif menu == "🛒 Buy & Sell Marketplace":
     for item in st.session_state.classifieds:
         if filter_type == "All" or item["type"] == filter_type:
             badge_color = "🔴 SELL" if item['type'] == 'Sell' else "🟢 BUY"
-            with st.card if hasattr(st, 'card') else st.container():
+            with st.container():
                 st.markdown(f"#### **[{badge_color}] {item['title']}**")
                 st.write(item['desc'])
                 st.caption(f"📞 Contact: **{item['contact']}** | Posted on: {item['date']}")
                 st.markdown("---")
 
     show_ad_banner("Classifieds Bottom")
-
 
